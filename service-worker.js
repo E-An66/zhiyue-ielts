@@ -1,6 +1,7 @@
-const BUILD = "20261112-vocab-bulk-delete";
+const BUILD = "20261204-reading538";
 const CACHE_NAME = `zhiyue-ielts-shell-${BUILD}`;
 const APP_SHELL = [
+  "./reading538.js", "./reading538-data.js", "./reading538.css",
   "./cloud/account.css",
   "./cloud/config.js",
   "./cloud/sync-model.js",
